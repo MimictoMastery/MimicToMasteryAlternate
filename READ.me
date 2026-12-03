@@ -1,0 +1,73 @@
+# Mimic to Mastery
+
+A responsive developer portfolio built with HTML, CSS, and vanilla JavaScript. It brings together my projects, tech stack, code experiments, and a small development journal.
+
+
+
+## About
+
+I'm Heather Lawson, a full-stack developer who came to technology through writing, teaching, and creative work. This site is where I show what I've built and how I think about building it.
+
+The name comes from the idea behind it: learning often begins by observing and copying, and with practice you keep going until you can create something of your own.
+
+## Features
+
+- **Responsive layout.** A card-based grid that adapts from desktop to tablet to phone.
+- **Animated terminal intro.** A typed terminal sequence that introduces the site, with a scroll-based fade into the portfolio.
+- **Projects and tech stack.** Rendered from JavaScript data, so adding a project means adding one object to an array.
+- **Code Lab.** A set of interactive code snippets with explanations and a copy-to-clipboard button.
+- **Field Journal.** A small blog section where entries open in an in-page reader.
+- **Accessibility.** Semantic HTML, ARIA labels, keyboard focus styles, and support for `prefers-reduced-motion`.
+
+## Built With
+
+- HTML5
+- CSS3 (custom properties, grid, flexbox, glass-style panels)
+- JavaScript (ES6+, no frameworks or libraries)
+- Font Awesome for icons
+- Google Fonts: Space Grotesk, JetBrains Mono, VT323, Moon Dance
+- Hosted on GitHub Pages
+
+## Project Structure
+
+```
+.
+├── index.html                  # Page structure and content
+├── style.css                   # All styling and responsive layout
+├── script.js                   # Rendering, terminal, Code Lab, journal
+└── Heather-Lawson-Resume.pdf   # Résumé linked from the intro
+```
+
+## Run It Locally
+
+No build step is needed.
+
+
+
+## Customizing
+
+Most content lives in arrays at the top of `script.js`:
+
+- `projects` for the project cards
+- `technologies` for the tech stack
+- `socialLinks` for the contact links
+- `codeExamples` for the Code Lab snippets
+- `journalPosts` for the Field Journal entries
+
+Colors, spacing, and glow effects are controlled by the variables in `:root` in `style.css`.
+
+## Featured Projects
+
+- **Code Quest Arcade.** A retro-inspired JavaScript trivia game built with Node.js, Express, and SQLite.
+- **ADHD Flip Cards.** An interactive card-based learning project.
+- **Summer Chores.** An asynchronous JavaScript project written with callbacks, Promises, and async/await.
+
+## Contact
+
+- GitHub: [MimictoMastery](https://github.com/MimictoMastery)
+- LinkedIn: [heather-lawson-dev](https://www.linkedin.com/in/heather-lawson-dev/)
+- YouTube: [@mimictomastery](https://www.youtube.com/@mimictomastery)
+
+## License
+
+© 2026 Heather Lawson. All rights reserved.
